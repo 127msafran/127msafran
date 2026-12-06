@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **mason.safran97@gmail.com**
 
-- ⚡ Fun fact **I play ice hockey**
+- ⚡ Fun fact: **I play ice hockey**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
